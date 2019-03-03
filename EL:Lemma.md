@@ -27,7 +27,13 @@
 Для обозначения только иронских ("и.") или только дигорских ("д.") лексем.
 
 # Толкование и примеры
-> ‘[Sense](https://github.com/obelyaev/abaevdict/wiki/EL:Sense)’ {; ‘[Sense](https://github.com/obelyaev/abaevdict/wiki/EL:Sense)’}. {— [ExampleGroup](https://github.com/obelyaev/abaevdict/wiki/EL:ExampleGroup).}.
+> [Sense](https://github.com/obelyaev/abaevdict/wiki/EL:Sense) {; [Sense](https://github.com/obelyaev/abaevdict/wiki/EL:Sense)}. {— [ExampleGroup](https://github.com/obelyaev/abaevdict/wiki/EL:ExampleGroup).}.
+
+Область толкования состоит из произвольного числа значений, разделённых точкой с запятой (;). Значения, как правило, выражаются короткими глоссами в марровских кавычках; такие глоссы, разделённые у Абаева запятыми (,), вводятся как элементы [SubSense](https://github.com/obelyaev/abaevdict/wiki/EL:SubSense) внутри [Sense](https://github.com/obelyaev/abaevdict/wiki/EL:Sense).
+
+Иногда вместо глосс встречаются и полноценные толкования (без точек с запятой). Они также записываются внутри элемента [Sense](https://github.com/obelyaev/abaevdict/wiki/EL:Sense), но уже в поле **Definition**. Пример см. в лексеме _**ællæx!**_. У лексем с толкованием всегда только один элемент [Sense](https://github.com/obelyaev/abaevdict/wiki/EL:Sense).
+
+За значением следуют примеры. У Абаева они объединены в группы, отделённые от значений и друг от друга тире (—). Чаще всего бывает только одна группа, но их может быть и несколько.
 
 # Этимология
 > ~ [Etymology](https://github.com/obelyaev/abaevdict/wiki/EL:Etymology)
