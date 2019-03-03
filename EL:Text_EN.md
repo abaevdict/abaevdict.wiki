@@ -1,1 +1,1 @@
-Placeholder
+См. [Text_RU](https://github.com/obelyaev/abaevdict/wiki/EL:Text_RU).
