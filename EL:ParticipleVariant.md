@@ -3,7 +3,7 @@
 # Форма
 **Pronuncation**
 
-## Элементы
+## Поля
 **Pronunciation** = Text
 > Форма причастия.
 
