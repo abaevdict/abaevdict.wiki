@@ -1,4 +1,4 @@
-> [**Number**]. [**TxBefore_RU/EN**] ‘**Gloss_RU/EN**’ {, [SubSense](https://github.com/obelyaev/abaevdict/wiki/EL:SubSense)} [**TxAfter_RU/EN**] 
+> [**Number**]. [**TxBefore_RU/EN**] ‘**Gloss_RU/EN**’ {, [SubSense](https://github.com/obelyaev/abaevdict/wiki/EL:SubSense)} [**TxAfter_RU/EN**]; [SenseComment](https://github.com/obelyaev/abaevdict/wiki/EL:SenseComment)
 >
 > OR
 >
