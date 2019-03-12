@@ -1,6 +1,6 @@
 > (**Type**) _**Example**_ **Translation_RU/EN** [Source](https://github.com/obelyaev/abaevdict/wiki/EL:Source)
 
-Пример со ссылкой (часть элемента [ExampleGroup](https://github.com/obelyaev/abaevdict/wiki/EL:ExampleGroup).
+Пример со ссылкой (часть элемента [ExampleGroup](https://github.com/obelyaev/abaevdict/wiki/EL:ExampleGroup)).
 
 # Поля
 > **Type** = "д."
