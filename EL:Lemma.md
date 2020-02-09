@@ -22,18 +22,18 @@
 
 Для обозначения лексем, не представленных в оригинальном словаре как отдельные входы. У большинства лексем это поле не заполняется.
 
-> **Type** = "и." | "д."
+> **Type** = "и." | "д." | "ю."
 
-Для обозначения только иронских ("и.") или только дигорских ("д.") лексем.
+Для обозначения только иронских ("и."), только дигорских ("д.") или только южно-осетинских ("ю.") лексем.
 
 # Толкование и примеры
-> [Sense](https://github.com/obelyaev/abaevdict/wiki/EL:Sense) {; [Sense](https://github.com/obelyaev/abaevdict/wiki/EL:Sense)}. {— [ExampleGroup](https://github.com/obelyaev/abaevdict/wiki/EL:ExampleGroup).}.
+> [SenseGroup](https://github.com/obelyaev/abaevdict/wiki/EL:SenseGroup) {; [SenseGroup](https://github.com/obelyaev/abaevdict/wiki/EL:SenseGroup)} {; [PreSubentryGroup](https://github.com/obelyaev/abaevdict/wiki/EL:PreSubentryGroup)} {— [ExampleGroup](https://github.com/obelyaev/abaevdict/wiki/EL:ExampleGroup)} {— [PostSubentryGroup](https://github.com/obelyaev/abaevdict/wiki/EL:PostSubentryGroup)} {— [ExampleGroup](https://github.com/obelyaev/abaevdict/wiki/EL:ExampleGroup)}.
 
-Область толкования состоит из произвольного числа значений, разделённых точкой с запятой (;). Значения, как правило, выражаются короткими глоссами в марровских кавычках; такие глоссы, разделённые у Абаева запятыми (,), вводятся как элементы [SubSense](https://github.com/obelyaev/abaevdict/wiki/EL:SubSense) внутри [Sense](https://github.com/obelyaev/abaevdict/wiki/EL:Sense).
+Область толкования состоит из произвольного числа групп значений, разделённых точкой с запятой (;). Каждая такая группа состоит из одного или более [значений](https://github.com/obelyaev/abaevdict/wiki/EL:SubSense), разделённых между собой запятыми (,).
 
 Иногда вместо глосс встречаются и полноценные толкования (без точек с запятой). Они также записываются внутри элемента [Sense](https://github.com/obelyaev/abaevdict/wiki/EL:Sense), но уже в поле **Definition**. Пример см. в лексеме _**ællæx!**_. У лексем с толкованием всегда только один элемент [Sense](https://github.com/obelyaev/abaevdict/wiki/EL:Sense).
 
-За значением следуют примеры. У Абаева они объединены в группы, отделённые от значений и друг от друга тире (—). Чаще всего бывает только одна группа, но их может быть и несколько.
+За значением следуют области примеров и идиоматических сочетаний (Subentry) в любом порядке (при этом области каждого типа могут встречаться сразу в двух и более местах). Примеры у Абаева объединены в группы, отделённые от значений и друг от друга тире (—). Идиоматические сочетания по техническим причинам разделены на [PreSubentryGroup](https://github.com/obelyaev/abaevdict/wiki/EL:PreSubentryGroup) и [PostSubentryGroup](https://github.com/obelyaev/abaevdict/wiki/EL:PostSubentryGroup) в зависимости от их линейной позиции.  Внутренняя структура обоих элементов в целом идентична.
 
 # Этимология
 > ~ [Etymology](https://github.com/obelyaev/abaevdict/wiki/EL:Etymology)
