@@ -1,0 +1,3 @@
+> {[PreComment](https://github.com/obelyaev/abaevdict/wiki/EL:PreComment)} [Subentry](https://github.com/obelyaev/abaevdict/wiki/EL:Subentry) {, [Subentry](https://github.com/obelyaev/abaevdict/wiki/EL:Subentry)}
+
+Контейнер для [Subentry](https://github.com/obelyaev/abaevdict/wiki/EL:Subentry), если они встречаются перед примерами. SubentryGroup разделяются между собой точками с запятой, тогда как [Subentry](https://github.com/obelyaev/abaevdict/wiki/EL:Subentry) разделяются запятыми. Последнее встречается редко, так что, как правило, одна SubentryGroup состоит из одной [Subentry](https://github.com/obelyaev/abaevdict/wiki/EL:Subentry).
