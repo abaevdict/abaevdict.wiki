@@ -3,9 +3,9 @@
 Пример со ссылкой (часть элемента [ExampleGroup](https://github.com/obelyaev/abaevdict/wiki/EL:ExampleGroup)).
 
 # Поля
-> **Type** = "д."
+> **Type** = List element
 
-Пока что здесь можно отвечать только дигорское происхождение примера. Вполне возможно, что понадобятся и другие поля. Возможно, нужно объединить с Lemma type?
+Обозначает диалектное происхождение примера. Тот же список, что и типы [леммы](https://github.com/obelyaev/abaevdict/wiki/EL:Lemma).
 
 > **Dialect** = List element
 
